@@ -27,7 +27,7 @@ Soy una apasionada por la resolución de problemas complejos y el diseño de arq
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/rocio-velazquez">
+  <a href="https://www.linkedin.com/in/rocio-alejandra-velazquez-146941287/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
